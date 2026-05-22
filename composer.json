@@ -1,0 +1,61 @@
+{
+    "name": "eminos/statamic-favicons",
+    "type": "statamic-addon",
+    "description": "Tiny Statamic companion add-on for the statamic-favicons NPX generator.",
+    "keywords": [
+        "statamic",
+        "addon",
+        "favicon",
+        "favicons",
+        "browser appearance"
+    ],
+    "homepage": "https://github.com/eminos/statamic-favicons",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Emin Jasarevic",
+            "email": "emin@kiwikiwi.se",
+            "homepage": "https://kiwikiwi.se",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "statamic/cms": "^6.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0",
+        "pestphp/pest-plugin-laravel": "^4.0",
+        "orchestra/testbench": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Eminos\\StatamicFavicons\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Eminos\\StatamicFavicons\\Tests\\": "tests"
+        }
+    },
+    "extra": {
+        "statamic": {
+            "name": "Statamic Favicons",
+            "description": "A companion add-on for the statamic-favicons NPX generator."
+        },
+        "laravel": {
+            "providers": [
+                "Eminos\\StatamicFavicons\\ServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "pixelfear/composer-dist-plugin": false
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    }
+}
