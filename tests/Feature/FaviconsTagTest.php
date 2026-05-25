@@ -28,3 +28,17 @@ it('falls back to generated json markup', function () {
     expect((string) Parse::template('{{ favicons }}', [], [], true))
         ->toContain('/assets/favicons/favicon.svg');
 });
+
+it('renders a debug comment when generated output is missing in debug mode', function () {
+    config()->set('app.debug', true);
+
+    expect((string) Parse::template('{{ favicons }}', [], [], true))
+        ->toContain('npx statamic-favicons generate');
+});
+
+it('renders nothing when generated output is missing outside debug mode', function () {
+    config()->set('app.debug', false);
+
+    expect((string) Parse::template('{{ favicons }}', [], [], true))
+        ->toBe('');
+});
