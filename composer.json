@@ -11,6 +11,10 @@
     ],
     "homepage": "https://github.com/eminos/statamic-favicons-addon",
     "license": "MIT",
+    "support": {
+        "issues": "https://github.com/eminos/statamic-favicons-addon/issues",
+        "source": "https://github.com/eminos/statamic-favicons-addon"
+    },
     "authors": [
         {
             "name": "Emin Jasarevic",

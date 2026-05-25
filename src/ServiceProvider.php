@@ -11,13 +11,6 @@ class ServiceProvider extends AddonServiceProvider
         Favicons::class,
     ];
 
-    public function register(): void
-    {
-        parent::register();
-
-        Favicons::register();
-    }
-
     public function bootAddon(): void
     {
         $this->mergeConfigFrom(__DIR__.'/../config/statamic-favicons.php', 'statamic-favicons');
