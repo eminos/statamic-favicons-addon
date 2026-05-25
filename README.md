@@ -10,6 +10,11 @@ npx statamic-favicons generate
 
 That command generates the favicon assets, manifest metadata, Antlers partial, and JSON data directly in your Statamic project. This add-on is optional. It exists as a small Statamic-native convenience layer for teams that prefer a tag in their layout.
 
+Related links:
+
+- NPX generator: https://www.npmjs.com/package/statamic-favicons
+- Generator source: https://github.com/eminos/statamic-favicons
+
 ## CLI Preview
 
 The generator is wizard-first. A typical run looks like this:
